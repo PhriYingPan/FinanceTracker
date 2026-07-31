@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "financetracker"
+version = "0.1.0"
+description = "Pull a public company's filed financial records from SEC EDGAR by ticker"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []  # standard library only
+
+[project.scripts]
+financetracker = "financetracker.cli:main"
+
+[tool.setuptools]
+packages = ["financetracker"]
